@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.idea/
+scrape.log
+.env
+
+# Textos baixados e traduzidos (conteúdo protegido por direitos autorais; não versionar)
+Output/raw/*
+Output/translated/*
+!Output/raw/.gitkeep
+!Output/translated/.gitkeep
